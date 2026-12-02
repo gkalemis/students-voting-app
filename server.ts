@@ -91,7 +91,7 @@ import { adminMiddleware } from './server/middleware';
 
 // Health check
 app.get('/api/health', (req, res) => {
-  res.json({ status: 'ok', version: '3.0.1' });
+  res.json({ status: 'ok', version: '3.0.2' });
 });
 
 // Completely clean / reset database

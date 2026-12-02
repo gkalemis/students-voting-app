@@ -4,6 +4,8 @@ Self-hosted bilingual Greek–English classroom presentation voting. Lecturers m
 
 Version 3.0.1 adds interactive quizzes and polls, question controls, live student/projector charts, and administrator JSON backup/restore. The Scientific Method question template is available when explicitly creating a quiz; startup never inserts sample polls. The administrator demo switch remains available without showing test credentials on the login screen.
 
+Version 3.0.2 compacts the student voting layout for phones and tablets. It changes no stored scores, historical grading criteria or archived results.
+
 ## Production deployment
 
 The application is a single Node/Express container serving the React/Vite interface and API. The included `docker-compose.yml` connects it to an existing Traefik Docker network; it does not install or modify Traefik and publishes no host port.

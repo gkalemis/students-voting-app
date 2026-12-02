@@ -1,5 +1,9 @@
 # Changelog
 
+## 3.0.2 — 2026-12-02
+
+- **Mobile Voting Layout & Touch Rating Optimization**: Streamlined mobile voting viewport spacing by compacting top branding and presenter stage cards and optimizing rating button dimensions (1 to 5) to eliminate vertical crowding and scale overlapping on compact mobile viewports.
+
 ## 3.0.1 — 2026-11-14
 
 - **Interactive Quiz Presenter Controls & Scientific Method Bank**: Added non-sequential question selection, projector standby mode, question skip/restore, Quiz reopening (`reopen_poll`), and refined all 19 Scientific Method questions grammatically, syntactically, and scientifically.

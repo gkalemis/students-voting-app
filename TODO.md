@@ -23,7 +23,7 @@ Planned work listed here is not represented as complete.
 
 ## Product and operations
 
-- Resolve development-only picomatch GHSA-fc5q-39xc-vjpf when a compatible patch becomes available; the 2026-11-18 audit reports five high dependency paths and zero runtime vulnerabilities.
+- Continue dependency audits on each import. The 2026-12-02 full audit reports zero vulnerabilities, superseding the earlier development-only picomatch advisory report.
 - Split the v3 frontend bundle to address Vite's 500 kB chunk warning (current main bundle approximately 553 kB before gzip).
 
 - Add polished UI for ownership transfer, demo reset/generation, import mapping, course assets, and administrator password resets.

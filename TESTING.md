@@ -30,7 +30,9 @@ docker run --rm --network none --tmpfs /app/data:uid=10001,gid=10001 \
   student-presentation-voting-voting-app node /app/runtime-smoke.mjs
 ```
 
-Check runtime advisories separately with `npm audit --omit=dev`. The 2026-11-18 integration has zero runtime advisories; five high development dependency reports derive from the unpatched picomatch advisory GHSA-fc5q-39xc-vjpf. Do not apply the suggested incompatible Vite downgrade automatically.
+The production-image test also checks that synthetic historical criteria, anonymous scores and archived rankings remain identical across startup and restart. It derives the expected version from the image's manifest.
+
+Check runtime advisories separately with `npm audit --omit=dev`. As of 2026-12-02, the full `npm audit --json` and both Docker dependency installs report zero vulnerabilities. This supersedes the older development-only advisory report; keep checking during each update rather than assuming an old audit still applies.
 
 ## Manual acceptance
 

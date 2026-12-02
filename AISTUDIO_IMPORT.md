@@ -16,4 +16,4 @@ These production integration rules apply to every import until the owner explici
 - Preserve Express 5's `/{*path}` SPA route and strict calendar-date validation for sessions and polls.
 - Keep mandatory first-login changes for newly created and reset accounts, including administrators.
 
-Last integrated application baseline: `28561c6` (AI Studio v3.0.1), 2026-11-18. Integrated source is tested and deployed; publication is pending authorization.
+Last integrated application baseline: `37de1e0f3a582fb3c22dac7c0c0481374c9f9592` (AI Studio v3.0.2), 2026-12-02. The tested v3.0.2 release is deployed.
